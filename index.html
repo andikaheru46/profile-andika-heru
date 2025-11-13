@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Pribadi Saya - Versi Baru</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #e0f7fa;
+      margin: 20px;
+      color: #004d40;
+    }
+    header {
+      text-align: center;
+      padding: 15px 0;
+      border-bottom: 3px solid #004d40;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      font-weight: 700;
+    }
+    header p {
+      margin: 5px 0 10px;
+      font-size: 1.1rem;
+      font-style: italic;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 30px;
+    }
+
+    .profile-card, .hobbies-form {
+      background-color: #00695c;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #004d40aa;
+      flex: 1;
+      color: white;
+    }
+
+    .profile-card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #4db6ac;
+      margin-bottom: 15px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .profile-card h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .bio-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    .bio-table th, .bio-table td {
+      border: 1px solid #4db6ac;
+      padding: 8px 12px;
+      text-align: left;
+    }
+
+    .bio-table th {
+      background-color: #004d40;
+      width: 35%;
+    }
+
+    .hobbies-form h3 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      border-bottom: 2px solid #4db6ac;
+      padding-bottom: 5px;
+    }
+
+    .hobbies-form ul {
+      list-style-type: circle;
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+    form input[type="text"],
+    form input[type="email"],
+    form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    form input[type="radio"],
+    form input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    form button {
+      margin-top: 20px;
+      background-color: #4db6ac;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      color: #004d40;
+      transition: background-color 0.3s ease;
+    }
+
+    form button:hover {
+      background-color: #00796b;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Profil Pribadi Saya</h1>
+  <p>Halaman Profil Mahasiswa</p>
+</header>
+
+<div class="container">
+  <div class="profile-card">
+    <img src="img/dika.jpg" alt="Foto Profil" />
+    <h2>Andika Heru Prasetyo</h2>
+    <p><strong>NIM:</strong> 246270001</p>
+    <p><strong>Hobi:</strong> Membaca dan photography</p>
+
+    <table class="bio-table">
+      <tr>
+        <th>Nama</th>
+        <td>Andika Heru Prasetyo</td>
+      </tr>
+      <tr>
+        <th>Tanggal Lahir</th>
+        <td>05 Desember 2005</td>
+      </tr>
+      <tr>
+        <th>Alamat</th>
+        <td>Jl. Basuki Rahmat 1</td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td>andikaheru46@gmail.com</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="hobbies-form">
+    <h3>Daftar Hobi dan Form Kontak</h3>
+
+    <h4>Hobi (List)</h4>
+    <ul>
+      <li>Membaca</li>
+      <li>photography</li>
+    </ul>
+
+    <form>
+      <label for="name">Nama Lengkap</label>
+      <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="contoh@email.com" required />
+
+      <label>Jenis Kelamin</label>
+      <input type="radio" id="male" name="gender" value="Laki-laki" />
+      <label for="male" style="display:inline;">Laki-laki</label>
+
+      <input type="radio" id="female" name="gender" value="Perempuan" />
+      <label for="female" style="display:inline;">Perempuan</label>
+
+      <input type="radio" id="other" name="gender" value="Lainnya" />
+      <label for="other" style="display:inline;">Lainnya</label>
+
+      <label>Hobi (pilih minimal satu)</label>
+      <input type="checkbox" id="hobi1" name="hobby" value="Membaca" />
+      <label for="hobi1" style="display:inline;">Membaca</label>
+
+      <input type="checkbox" id="hobi2" name="hobby" value="Memasak" />
+      <label for="hobi2" style="display:inline;">photography</label>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
